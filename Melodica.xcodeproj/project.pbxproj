@@ -7,26 +7,163 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		34B09FE1309EE64100DA745C /* WidgetKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 34B09FE0309EE64100DA745C /* WidgetKit.framework */; };
+		34B09FE3309EE64100DA745C /* SwiftUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 34B09FE2309EE64100DA745C /* SwiftUI.framework */; };
+		34B09FF2309EE64300DA745C /* MelodicaWidgetsExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 34B09FDE309EE64100DA745C /* MelodicaWidgetsExtension.appex */; platformFilter = ios; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 		34D3D80D2FE081D200EF9EB0 /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 34D3D80C2FE081D200EF9EB0 /* Localizable.xcstrings */; };
 		34E472052FDE2CBD0057CE65 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 34E472042FDE2CBD0057CE65 /* Assets.xcassets */; };
+		44000004309EE64100DA745C /* Models,WatchBridgePayloads.swift in Sources */ = {isa = PBXBuildFile; fileRef = 44000003309EE64100DA745C /* Models,WatchBridgePayloads.swift */; };
+		44000005309EE64100DA745C /* Models,WatchBridgePayloads.swift in Sources */ = {isa = PBXBuildFile; fileRef = 44000003309EE64100DA745C /* Models,WatchBridgePayloads.swift */; };
+		44000006309EE64100DA745C /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 34D3D80C2FE081D200EF9EB0 /* Localizable.xcstrings */; };
+		44000007309EE64100DA745C /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 34D3D80C2FE081D200EF9EB0 /* Localizable.xcstrings */; };
+		44000009309EE64100DA745C /* MelodicaWatch.app in Embed Watch Content */ = {isa = PBXBuildFile; fileRef = 44000002309EE64100DA745C /* MelodicaWatch.app */; platformFilter = ios; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 /* End PBXBuildFile section */
 
+/* Begin PBXContainerItemProxy section */
+		34B09FF0309EE64300DA745C /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 34E471F52FDE2CBC0057CE65 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 34B09FDD309EE64100DA745C;
+			remoteInfo = MelodicaWidgetsExtension;
+		};
+		4400000C309EE64100DA745C /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 34E471F52FDE2CBC0057CE65 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 44000021309EE64100DA745C;
+			remoteInfo = MelodicaWatch;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		34B09FF7309EE64300DA745C /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				34B09FF2309EE64300DA745C /* MelodicaWidgetsExtension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		44000013309EE64100DA745C /* Embed Watch Content */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "$(CONTENTS_FOLDER_PATH)/Watch";
+			dstSubfolderSpec = 16;
+			files = (
+				44000009309EE64100DA745C /* MelodicaWatch.app in Embed Watch Content */,
+			);
+			name = "Embed Watch Content";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
 /* Begin PBXFileReference section */
+		34B09FDE309EE64100DA745C /* MelodicaWidgetsExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = MelodicaWidgetsExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		34B09FE0309EE64100DA745C /* WidgetKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WidgetKit.framework; path = System/Library/Frameworks/WidgetKit.framework; sourceTree = SDKROOT; };
+		34B09FE2309EE64100DA745C /* SwiftUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SwiftUI.framework; path = System/Library/Frameworks/SwiftUI.framework; sourceTree = SDKROOT; };
 		34D3D80C2FE081D200EF9EB0 /* Localizable.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = Localizable.xcstrings; sourceTree = "<group>"; };
 		34E471FD2FDE2CBC0057CE65 /* Melodica.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Melodica.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		34E472042FDE2CBD0057CE65 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		44000001309EE64100DA745C /* MelodicaWatchWidgets.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = MelodicaWatchWidgets.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		44000002309EE64100DA745C /* MelodicaWatch.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MelodicaWatch.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		44000003309EE64100DA745C /* Models,WatchBridgePayloads.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "Models,WatchBridgePayloads.swift"; path = "Melodica/Unified/Models/Models,WatchBridgePayloads.swift"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		34B09F88309D4B6500DA745C /* Exceptions for "Melodica" folder in "Melodica" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 34E471FC2FDE2CBC0057CE65 /* Melodica */;
+		};
+		34B09FF6309EE64300DA745C /* Exceptions for "MelodicaWidgets" folder in "MelodicaWidgetsExtension" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 34B09FDD309EE64100DA745C /* MelodicaWidgetsExtension */;
+		};
+		4400000E309EE64100DA745C /* Exceptions for "MelodicaWatch" folder in "MelodicaWatch" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 44000021309EE64100DA745C /* MelodicaWatch */;
+		};
+		4400000F309EE64100DA745C /* Exceptions for "MelodicaWatchWidgets" folder in "MelodicaWatchWidgets" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 44000020309EE64100DA745C /* MelodicaWatchWidgets */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
 /* Begin PBXFileSystemSynchronizedRootGroup section */
+		34B09FE4309EE64100DA745C /* MelodicaWidgets */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				34B09FF6309EE64300DA745C /* Exceptions for "MelodicaWidgets" folder in "MelodicaWidgetsExtension" target */,
+			);
+			path = MelodicaWidgets;
+			sourceTree = "<group>";
+		};
 		34E471FF2FDE2CBC0057CE65 /* Melodica */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				34B09F88309D4B6500DA745C /* Exceptions for "Melodica" folder in "Melodica" target */,
+			);
 			path = Melodica;
+			sourceTree = "<group>";
+		};
+		44000010309EE64100DA745C /* MelodicaWatch */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				4400000E309EE64100DA745C /* Exceptions for "MelodicaWatch" folder in "MelodicaWatch" target */,
+			);
+			path = MelodicaWatch;
+			sourceTree = "<group>";
+		};
+		44000011309EE64100DA745C /* MelodicaWatchWidgets */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				4400000F309EE64100DA745C /* Exceptions for "MelodicaWatchWidgets" folder in "MelodicaWatchWidgets" target */,
+			);
+			path = MelodicaWatchWidgets;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
+		34B09FDB309EE64100DA745C /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				34B09FE3309EE64100DA745C /* SwiftUI.framework in Frameworks */,
+				34B09FE1309EE64100DA745C /* WidgetKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		34E471FA2FDE2CBC0057CE65 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		44000015309EE64100DA745C /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		44000018309EE64100DA745C /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -36,12 +173,26 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		34B09FDF309EE64100DA745C /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				34B09FE0309EE64100DA745C /* WidgetKit.framework */,
+				34B09FE2309EE64100DA745C /* SwiftUI.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
 		34E471F42FDE2CBC0057CE65 = {
 			isa = PBXGroup;
 			children = (
 				34D3D80C2FE081D200EF9EB0 /* Localizable.xcstrings */,
 				34E472042FDE2CBD0057CE65 /* Assets.xcassets */,
+				44000003309EE64100DA745C /* Models,WatchBridgePayloads.swift */,
 				34E471FF2FDE2CBC0057CE65 /* Melodica */,
+				34B09FE4309EE64100DA745C /* MelodicaWidgets */,
+				44000010309EE64100DA745C /* MelodicaWatch */,
+				44000011309EE64100DA745C /* MelodicaWatchWidgets */,
+				34B09FDF309EE64100DA745C /* Frameworks */,
 				34E471FE2FDE2CBC0057CE65 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -50,6 +201,9 @@
 			isa = PBXGroup;
 			children = (
 				34E471FD2FDE2CBC0057CE65 /* Melodica.app */,
+				34B09FDE309EE64100DA745C /* MelodicaWidgetsExtension.appex */,
+				44000002309EE64100DA745C /* MelodicaWatch.app */,
+				44000001309EE64100DA745C /* MelodicaWatchWidgets.appex */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -57,6 +211,28 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
+		34B09FDD309EE64100DA745C /* MelodicaWidgetsExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 34B09FF3309EE64300DA745C /* Build configuration list for PBXNativeTarget "MelodicaWidgetsExtension" */;
+			buildPhases = (
+				34B09FDA309EE64100DA745C /* Sources */,
+				34B09FDB309EE64100DA745C /* Frameworks */,
+				34B09FDC309EE64100DA745C /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				34B09FE4309EE64100DA745C /* MelodicaWidgets */,
+			);
+			name = MelodicaWidgetsExtension;
+			packageProductDependencies = (
+			);
+			productName = MelodicaWidgetsExtension;
+			productReference = 34B09FDE309EE64100DA745C /* MelodicaWidgetsExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
 		34E471FC2FDE2CBC0057CE65 /* Melodica */ = {
 			isa = PBXNativeTarget;
 			buildConfigurationList = 34E472082FDE2CBD0057CE65 /* Build configuration list for PBXNativeTarget "Melodica" */;
@@ -64,10 +240,14 @@
 				34E471F92FDE2CBC0057CE65 /* Sources */,
 				34E471FA2FDE2CBC0057CE65 /* Frameworks */,
 				34E471FB2FDE2CBC0057CE65 /* Resources */,
+				34B09FF7309EE64300DA745C /* Embed Foundation Extensions */,
+				44000013309EE64100DA745C /* Embed Watch Content */,
 			);
 			buildRules = (
 			);
 			dependencies = (
+				34B09FF1309EE64300DA745C /* PBXTargetDependency */,
+				4400000D309EE64100DA745C /* PBXTargetDependency */,
 			);
 			fileSystemSynchronizedGroups = (
 				34E471FF2FDE2CBC0057CE65 /* Melodica */,
@@ -79,6 +259,50 @@
 			productReference = 34E471FD2FDE2CBC0057CE65 /* Melodica.app */;
 			productType = "com.apple.product-type.application";
 		};
+		44000020309EE64100DA745C /* MelodicaWatchWidgets */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 44000022309EE64100DA745C /* Build configuration list for PBXNativeTarget "MelodicaWatchWidgets" */;
+			buildPhases = (
+				44000014309EE64100DA745C /* Sources */,
+				44000015309EE64100DA745C /* Frameworks */,
+				44000016309EE64100DA745C /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				44000011309EE64100DA745C /* MelodicaWatchWidgets */,
+			);
+			name = MelodicaWatchWidgets;
+			packageProductDependencies = (
+			);
+			productName = MelodicaWatchWidgets;
+			productReference = 44000001309EE64100DA745C /* MelodicaWatchWidgets.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		44000021309EE64100DA745C /* MelodicaWatch */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 44000025309EE64100DA745C /* Build configuration list for PBXNativeTarget "MelodicaWatch" */;
+			buildPhases = (
+				44000017309EE64100DA745C /* Sources */,
+				44000018309EE64100DA745C /* Frameworks */,
+				44000019309EE64100DA745C /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				44000010309EE64100DA745C /* MelodicaWatch */,
+			);
+			name = MelodicaWatch;
+			packageProductDependencies = (
+			);
+			productName = MelodicaWatch;
+			productReference = 44000002309EE64100DA745C /* MelodicaWatch.app */;
+			productType = "com.apple.product-type.application";
+		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
@@ -86,12 +310,21 @@
 			isa = PBXProject;
 			attributes = {
 				BuildIndependentTargetsInParallel = 1;
-				LastSwiftUpdateCheck = 2650;
-				LastUpgradeCheck = 2700;
+				LastSwiftUpdateCheck = 2700;
+				LastUpgradeCheck = 2720;
 				TargetAttributes = {
+					34B09FDD309EE64100DA745C = {
+						CreatedOnToolsVersion = 27.0;
+					};
 					34E471FC2FDE2CBC0057CE65 = {
 						CreatedOnToolsVersion = 26.5;
 						LastSwiftMigration = 2650;
+					};
+					44000020309EE64100DA745C = {
+						CreatedOnToolsVersion = 27.2;
+					};
+					44000021309EE64100DA745C = {
+						CreatedOnToolsVersion = 27.2;
 					};
 				};
 			};
@@ -118,11 +351,21 @@
 			projectRoot = "";
 			targets = (
 				34E471FC2FDE2CBC0057CE65 /* Melodica */,
+				34B09FDD309EE64100DA745C /* MelodicaWidgetsExtension */,
+				44000021309EE64100DA745C /* MelodicaWatch */,
+				44000020309EE64100DA745C /* MelodicaWatchWidgets */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
+		34B09FDC309EE64100DA745C /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		34E471FB2FDE2CBC0057CE65 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -132,9 +375,32 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		44000016309EE64100DA745C /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				44000007309EE64100DA745C /* Localizable.xcstrings in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		44000019309EE64100DA745C /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				44000006309EE64100DA745C /* Localizable.xcstrings in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
+		34B09FDA309EE64100DA745C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		34E471F92FDE2CBC0057CE65 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -142,9 +408,109 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		44000014309EE64100DA745C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				44000005309EE64100DA745C /* Models,WatchBridgePayloads.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		44000017309EE64100DA745C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				44000004309EE64100DA745C /* Models,WatchBridgePayloads.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXSourcesBuildPhase section */
 
+/* Begin PBXTargetDependency section */
+		34B09FF1309EE64300DA745C /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			platformFilter = ios;
+			target = 34B09FDD309EE64100DA745C /* MelodicaWidgetsExtension */;
+			targetProxy = 34B09FF0309EE64300DA745C /* PBXContainerItemProxy */;
+		};
+		4400000D309EE64100DA745C /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			platformFilter = ios;
+			target = 44000021309EE64100DA745C /* MelodicaWatch */;
+			targetProxy = 4400000C309EE64100DA745C /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
 /* Begin XCBuildConfiguration section */
+		34B09FF4309EE64300DA745C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_ENTITLEMENTS = MelodicaWidgets/MelodicaWidgets.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 130;
+				ENABLE_ONLY_ACTIVE_RESOURCES = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = MelodicaWidgets/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = MelodicaWidgets;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INFOPLIST_KEY_NSSupportsLiveActivities = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.6.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "-23.Melodica.MelodicaWidgets";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		34B09FF5309EE64300DA745C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_ENTITLEMENTS = MelodicaWidgets/MelodicaWidgets.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 130;
+				ENABLE_ONLY_ACTIVE_RESOURCES = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = MelodicaWidgets/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = MelodicaWidgets;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INFOPLIST_KEY_NSSupportsLiveActivities = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.6.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "-23.Melodica.MelodicaWidgets";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
 		34E472062FDE2CBD0057CE65 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
@@ -182,6 +548,7 @@
 				COPY_PHASE_STRIP = NO;
 				DEAD_CODE_STRIPPING = YES;
 				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = "";
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				ENABLE_TESTABILITY = YES;
 				ENABLE_USER_SCRIPT_SANDBOXING = YES;
@@ -200,7 +567,7 @@
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
 				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
-				MACOSX_DEPLOYMENT_TARGET = 26.5;
+				MACOSX_DEPLOYMENT_TARGET = 15.6;
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				MTL_FAST_MATH = YES;
 				ONLY_ACTIVE_ARCH = YES;
@@ -249,6 +616,7 @@
 				COPY_PHASE_STRIP = NO;
 				DEAD_CODE_STRIPPING = YES;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "";
 				ENABLE_NS_ASSERTIONS = NO;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				ENABLE_USER_SCRIPT_SANDBOXING = YES;
@@ -261,7 +629,7 @@
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
 				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
-				MACOSX_DEPLOYMENT_TARGET = 26.5;
+				MACOSX_DEPLOYMENT_TARGET = 15.6;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
 				SDKROOT = macosx;
@@ -280,31 +648,45 @@
 				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = NO;
 				AUTOMATION_APPLE_EVENTS = NO;
 				CLANG_ENABLE_MODULES = YES;
+				"CODE_SIGN_ENTITLEMENTS[sdk=iphone*]" = "Melodica/Melodica-iOS.entitlements";
+				"CODE_SIGN_ENTITLEMENTS[sdk=macosx*]" = Melodica/Melodica.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				COMBINE_HIDPI_IMAGES = YES;
-				CURRENT_PROJECT_VERSION = 74;
+				CURRENT_PROJECT_VERSION = 130;
 				DEAD_CODE_STRIPPING = YES;
-				DEVELOPMENT_TEAM = "";
-				ENABLE_APP_SANDBOX = NO;
+				ENABLE_APP_SANDBOX = YES;
 				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_INCOMING_NETWORK_CONNECTIONS = NO;
+				ENABLE_ONLY_ACTIVE_RESOURCES = NO;
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = NO;
 				ENABLE_PREVIEWS = YES;
 				ENABLE_RESOURCE_ACCESS_AUDIO_INPUT = NO;
+				ENABLE_RESOURCE_ACCESS_BLUETOOTH = NO;
 				ENABLE_RESOURCE_ACCESS_CALENDARS = NO;
 				ENABLE_RESOURCE_ACCESS_CAMERA = NO;
 				ENABLE_RESOURCE_ACCESS_CONTACTS = NO;
 				ENABLE_RESOURCE_ACCESS_LOCATION = NO;
 				ENABLE_RESOURCE_ACCESS_PHOTO_LIBRARY = NO;
+				ENABLE_RESOURCE_ACCESS_PRINTING = NO;
+				ENABLE_RESOURCE_ACCESS_USB = NO;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_FILE = "";
+				INFOPLIST_FILE = Melodica/Info.plist;
 				INFOPLIST_KEY_CFBundleDisplayName = Melodica;
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.music";
+				INFOPLIST_KEY_LSSupportsOpeningDocumentsInPlace = YES;
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INFOPLIST_KEY_NSSupportsLiveActivities = YES;
+				INFOPLIST_KEY_NSSupportsLiveActivitiesFrequentUpdates = YES;
+				INFOPLIST_KEY_UIRequiresFullScreen = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/../Frameworks",
 				);
 				MACOSX_DEPLOYMENT_TARGET = 15.6;
-				MARKETING_VERSION = 1.5.4;
+				MARKETING_VERSION = 1.6.0;
 				PRODUCT_BUNDLE_IDENTIFIER = "-23.Melodica";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				REGISTER_APP_GROUPS = YES;
@@ -315,6 +697,7 @@
 				RUNTIME_EXCEPTION_DISABLE_EXECUTABLE_PAGE_PROTECTION = NO;
 				RUNTIME_EXCEPTION_DISABLE_LIBRARY_VALIDATION = NO;
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
@@ -323,6 +706,7 @@
 				SWIFT_STRICT_CONCURRENCY = complete;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
 			};
 			name = Debug;
 		};
@@ -335,31 +719,45 @@
 				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = NO;
 				AUTOMATION_APPLE_EVENTS = NO;
 				CLANG_ENABLE_MODULES = YES;
+				"CODE_SIGN_ENTITLEMENTS[sdk=iphone*]" = "Melodica/Melodica-iOS.entitlements";
+				"CODE_SIGN_ENTITLEMENTS[sdk=macosx*]" = Melodica/Melodica.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				COMBINE_HIDPI_IMAGES = YES;
-				CURRENT_PROJECT_VERSION = 74;
+				CURRENT_PROJECT_VERSION = 130;
 				DEAD_CODE_STRIPPING = YES;
-				DEVELOPMENT_TEAM = "";
-				ENABLE_APP_SANDBOX = NO;
+				ENABLE_APP_SANDBOX = YES;
 				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_INCOMING_NETWORK_CONNECTIONS = NO;
+				ENABLE_ONLY_ACTIVE_RESOURCES = NO;
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = NO;
 				ENABLE_PREVIEWS = YES;
 				ENABLE_RESOURCE_ACCESS_AUDIO_INPUT = NO;
+				ENABLE_RESOURCE_ACCESS_BLUETOOTH = NO;
 				ENABLE_RESOURCE_ACCESS_CALENDARS = NO;
 				ENABLE_RESOURCE_ACCESS_CAMERA = NO;
 				ENABLE_RESOURCE_ACCESS_CONTACTS = NO;
 				ENABLE_RESOURCE_ACCESS_LOCATION = NO;
 				ENABLE_RESOURCE_ACCESS_PHOTO_LIBRARY = NO;
+				ENABLE_RESOURCE_ACCESS_PRINTING = NO;
+				ENABLE_RESOURCE_ACCESS_USB = NO;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_FILE = "";
+				INFOPLIST_FILE = Melodica/Info.plist;
 				INFOPLIST_KEY_CFBundleDisplayName = Melodica;
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.music";
+				INFOPLIST_KEY_LSSupportsOpeningDocumentsInPlace = YES;
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INFOPLIST_KEY_NSSupportsLiveActivities = YES;
+				INFOPLIST_KEY_NSSupportsLiveActivitiesFrequentUpdates = YES;
+				INFOPLIST_KEY_UIRequiresFullScreen = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/../Frameworks",
 				);
 				MACOSX_DEPLOYMENT_TARGET = 15.6;
-				MARKETING_VERSION = 1.5.4;
+				MARKETING_VERSION = 1.6.0;
 				PRODUCT_BUNDLE_IDENTIFIER = "-23.Melodica";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				REGISTER_APP_GROUPS = YES;
@@ -370,6 +768,7 @@
 				RUNTIME_EXCEPTION_DISABLE_EXECUTABLE_PAGE_PROTECTION = NO;
 				RUNTIME_EXCEPTION_DISABLE_LIBRARY_VALIDATION = NO;
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
@@ -377,12 +776,162 @@
 				SWIFT_STRICT_CONCURRENCY = complete;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		44000023309EE64100DA745C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = MelodicaWatchWidgets/MelodicaWatchWidgets.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 130;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = MelodicaWatchWidgets/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Melodica Watch";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.6.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "-23.Melodica.watchkitapp.widgets";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "watchos watchsimulator";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 11.0;
+			};
+			name = Debug;
+		};
+		44000024309EE64100DA745C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = MelodicaWatchWidgets/MelodicaWatchWidgets.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 130;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = MelodicaWatchWidgets/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Melodica Watch";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.6.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "-23.Melodica.watchkitapp.widgets";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "watchos watchsimulator";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				VALIDATE_PRODUCT = YES;
+				WATCHOS_DEPLOYMENT_TARGET = 11.0;
+			};
+			name = Release;
+		};
+		44000026309EE64100DA745C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = MelodicaWatch/MelodicaWatch.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 130;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = MelodicaWatch/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = Melodica;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = "-23.Melodica";
+				INFOPLIST_KEY_WKRunsIndependentlyOfCompanionApp = NO;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.6.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "-23.Melodica.watchkitapp";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "watchos watchsimulator";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 11.0;
+			};
+			name = Debug;
+		};
+		44000027309EE64100DA745C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = MelodicaWatch/MelodicaWatch.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 130;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = MelodicaWatch/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = Melodica;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = "-23.Melodica";
+				INFOPLIST_KEY_WKRunsIndependentlyOfCompanionApp = NO;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.6.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "-23.Melodica.watchkitapp";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "watchos watchsimulator";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				VALIDATE_PRODUCT = YES;
+				WATCHOS_DEPLOYMENT_TARGET = 11.0;
 			};
 			name = Release;
 		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
+		34B09FF3309EE64300DA745C /* Build configuration list for PBXNativeTarget "MelodicaWidgetsExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				34B09FF4309EE64300DA745C /* Debug */,
+				34B09FF5309EE64300DA745C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
 		34E471F82FDE2CBC0057CE65 /* Build configuration list for PBXProject "Melodica" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
@@ -397,6 +946,24 @@
 			buildConfigurations = (
 				34E472092FDE2CBD0057CE65 /* Debug */,
 				34E4720A2FDE2CBD0057CE65 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		44000022309EE64100DA745C /* Build configuration list for PBXNativeTarget "MelodicaWatchWidgets" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				44000023309EE64100DA745C /* Debug */,
+				44000024309EE64100DA745C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		44000025309EE64100DA745C /* Build configuration list for PBXNativeTarget "MelodicaWatch" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				44000026309EE64100DA745C /* Debug */,
+				44000027309EE64100DA745C /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;

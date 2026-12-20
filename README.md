@@ -24,6 +24,18 @@ If you've also been looking for a lightweight player that actually handles tags,
 
 ## ✨ Features
 
+- **Hi-Res Playback Engine** — MP3, FLAC, ALAC, M4A/AAC, OGG, OPUS with CUE sheet support, gapless playback, crossfade, silence skip, and ReplayGain normalization.
+- **Advanced DSP** — 10-band equalizer with auto-apply by genre, 3D spatial audio (HRTF), reverb & delay effects, and auto volume leveling (Night Mode).
+- **Karaoke-Style Lyrics** — word-by-word LRC synchronization, transliteration & pronunciation guides, on-device translation, plus spectrum, circular, and waveform visualizations.
+- **Smart Library** — rule-based smart playlists, fully on-device recommendations, live folder watcher, M3U import/export, library statistics, and persistent playback state.
+- **Tag Editing & Quality Detective** — built-in tag & artwork editor, plus spectral fake-FLAC detection with batch quality scanning.
+- **Native macOS Experience** — Liquid Glass & dark themes, mini player, menu bar player, media keys, drag & drop, 7 languages.
+- **MCP Bridge for AI Assistants** — embedded localhost MCP server (macOS) exposing 30+ tools for library, playback, playlists, tags, and audio control.
+- **Music Video Clips** — automatic sidecar music-video discovery with cached thumbnails and a switchable audio source.
+
+<details>
+<summary><b>📋 Full Feature List</b></summary>
+
 ### 🎧 Playback & Audio Engine
 - **Broad Format Support**: Native playback for MP3, FLAC, M4A, ALAC, AAC, OGG, and OPUS.
 - **CUE Sheet Support**: Seamlessly parse and play single-file albums split by `.cue` files.
@@ -105,10 +117,23 @@ If you've also been looking for a lightweight player that actually handles tags,
 - **Drag & Drop Import**: Supports drag-and-drop of audio files, folders, and playlists (.m3u / .m3u8) directly into the app from Finder.
 - **In-App Drag & Drop**: Drag tracks from the library into the playback queue to reorder songs on the fly, or drop new cover images directly onto album art in the Tag Editor.
 
+### 🎬 Music Video Clips
+- **Sidecar Video Discovery**: Automatically finds music video files (`.mp4`, `.mov`, `.m4v`) for your tracks in `Clips` / `Videos` subfolders next to the music.
+- **Cached Thumbnails & Flexible Audio**: Generates and caches 16:9 video thumbnails and durations, with a switchable audio source (video file audio vs. the original audio track).
+
+### 🔌 MCP Bridge (macOS)
+- **Local MCP Server for AI Assistants**: Embedded loopback-only Streamable HTTP MCP endpoint (default port `27125`, Bearer-token protected) exposing **30+ tools** — browse and search the library, control playback and queue, manage playlists and smart playlists, read/write tags and lyrics, manage covers, analyze audio quality, configure DSP, and control UI & settings. Ideal for wiring Melodica up to AI coding assistants and agents. Configurable in **Settings → MCP Bridge**.
+- **Permission Model**: 7 tool groups with 3 permission modes (Read-Only, Safe Write, Full Read/Write), per-folder and per-playlist allow/block lists, and native confirmation dialogs before destructive actions (tag disk writes, playlist deletion, M3U export).
+- **Safety Net**: Automatic recovery snapshots before modifications, plus an activity history with allow/deny/error filtering.
+
 ### 🛠️ Developer & Power-User Tools
 - **Developer Diagnostics Suite**: Built-in test window accessible from the menu bar to run self-tests on the audio engine, metadata parsers, playlists, folder watcher, and caches, with exportable reports.
 - **Recommendation Simulator**: Interactive tool accessible from the menu bar to preview recommendation algorithms across different times of day and inspect per-track affinity scores.
 - **Cache & State Utilities**: Safely reset application state, clear thumbnail/image caches, or rebuild waveform caches on demand.
+
+</details>
+
+*Platform note: macOS is the only supported platform today. Basic groundwork for iOS and watchOS is laid into the architecture (a shared codebase and scaffolded targets), but those ports are not complete or supported yet.*
 
 ---
 
