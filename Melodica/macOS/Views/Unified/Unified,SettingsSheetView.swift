@@ -708,22 +708,36 @@ struct ThemeSettingsView: View {
                                 .font(.system(size: 13, weight: .semibold))
                                 .foregroundColor(settings.textMain)
 
-                            Picker("", selection: Binding(
-                                get: { settings.animationStyle },
-                                set: { newStyle in
-                                    settings.setAnimationStyle(newStyle)
-                                    if newStyle == .standard {
-                                        ImmersiveMotionController.shared.resetImmediate()
-                                    }
-                                }
-                            )) {
+                            HStack(spacing: 3) {
                                 ForEach(AnimationStyleMode.allCases) { mode in
-                                    Text(LocalizedStringKey(mode.localizedKey))
-                                        .tag(mode)
+                                    let isSelected = settings.animationStyle == mode
+                                    Button {
+                                        withAnimation(.easeInOut(duration: 0.15)) {
+                                            settings.setAnimationStyle(mode)
+                                            if mode == .standard {
+                                                ImmersiveMotionController.shared.resetImmediate()
+                                            }
+                                        }
+                                    } label: {
+                                        Text(LocalizedStringKey(mode.localizedKey))
+                                            .font(.system(size: 12, weight: isSelected ? .semibold : .regular))
+                                            .foregroundColor(isSelected ? .white : settings.textMain)
+                                            .frame(maxWidth: .infinity)
+                                            .padding(.vertical, 6)
+                                            .background(
+                                                RoundedRectangle(cornerRadius: 6)
+                                                    .fill(isSelected ? Color.accent : Color.clear)
+                                            )
+                                            .contentShape(RoundedRectangle(cornerRadius: 6))
+                                    }
+                                    .buttonStyle(.plain)
                                 }
                             }
-                            .labelsHidden()
-                            .pickerStyle(.segmented)
+                            .padding(3)
+                            .background(
+                                RoundedRectangle(cornerRadius: 8)
+                                    .fill(Color.white.opacity(0.06))
+                            )
                             .frame(maxWidth: 280)
 
                             Text(LocalizedStringKey(
